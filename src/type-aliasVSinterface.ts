@@ -1,6 +1,7 @@
 // //* type alias vs interface
 // //* type alias vs interface
 // //* type alias vs interface
+// //* type alias vs interface
 
 // //? Interface is generally connected to objects
 // //? type alias is more connected to literals, unions, tuples, primitives
