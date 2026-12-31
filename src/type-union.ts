@@ -1,5 +1,6 @@
 // Literal Type
 // Literal Type
+// Literal Type
 
 type Status = "active";
 let isStatus : Status = "active";
