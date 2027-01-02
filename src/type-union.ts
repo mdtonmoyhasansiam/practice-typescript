@@ -15,6 +15,7 @@ console.log(id);
 
 
 // Literal Union 
+// Literal Union 
 
 type Salary = "active" | "inActive" | "pending"
 let salary : Salary = "pending"
